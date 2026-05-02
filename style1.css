@@ -1,0 +1,29 @@
+body{
+    background-color: #f691a2;
+    color: aliceblue;    
+    padding-top: 50px;
+}
+h1{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 2.5rem;
+    padding-bottom: 30px;
+    
+}
+table{
+    border: 1px solid white;
+    border-collapse: collapse;
+    width:90%;
+    margin: auto;
+    
+}
+th{
+    padding: 10px;
+}
+td{
+    padding: 10px;
+    font-size: x-small;
+}
+td:hover{
+    background-color: #f0f8ff58;
+}   
